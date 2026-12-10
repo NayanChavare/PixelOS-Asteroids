@@ -1,6 +1,12 @@
 Note : 
 *** Due to the limitation of storage on my drive I will only be keeping 5 latest build. ***
 
+10/12/26
+- December Security Patch
+- Upstream Kernel to 6.1.193
+- Improved overall smoothness and stabilty
+- Update firmware/vendor to Asteroids_C5.0-261106-1007
+
 10/11/26
 - Switched to 6.1 kernel
 - November Security Patch
