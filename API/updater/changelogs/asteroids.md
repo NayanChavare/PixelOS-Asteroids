@@ -1,6 +1,17 @@
 Note : 
 *** Due to the limitation of storage on my drive I will only be keeping 5 latest build. ***
 
+19/12/26
+- Initial Android 17 QPR2 build (December 2026 security patch)
+- Added PixelOS OTA Updater support
+- Upstreamed kernel to 6.1.195 with Nothing OS & CLO fixes (charging, audio, Wi-Fi stability)
+- Updated vendor/firmware to Asteroids_C5.0-261209-1815
+- Updated Nothing Camera to 17.0.01.11.01 (C5.0)
+- Improved status bar padding and centered display cutout bounding rect
+- Fixed EuiccGoogle boot crashes on non-eSIM variants
+- Fixed Dolby UI and Wi-Fi Display compatibility for Android 17 QPR2
+- Optimized system and performance
+
 10/12/26
 - December Security Patch
 - Upstream Kernel to 6.1.193
