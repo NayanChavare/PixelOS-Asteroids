@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "datetime": 1797688548,
+    "files": [
+      {
+        "filename": "PixelOS_asteroids-17.2-20261219-1357.zip",
+        "os_patch_level": "2026-12-05",
+        "os_sdk_level": 37,
+        "ota_property_files": "payload_metadata.bin:4752:42184,payload.bin:4752:3650774409,payload_properties.txt:3650779219:155,apex_info.pb:2223:1518,care_map.pb:3788:917,metadata:69:680,metadata.pb:817:1358",
+        "sha256": "c0cd99c4d1807ecba8eee03f48cafa1857dd09358d93b4e255aa265d8031e616",
+        "size": 3650782591,
+        "url": "https://sourceforge.net/projects/pixelos-asteroids/files/PixelOS_asteroids-17.2-20261219-1357.zip/download"
+      }
+    ],
+    "type": "ci",
+    "version": "17.2"
+  }
+]
