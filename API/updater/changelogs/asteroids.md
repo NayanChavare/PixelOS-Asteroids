@@ -1,6 +1,13 @@
 Note : 
 *** Due to the limitation of storage on my drive I will only be keeping 5 latest build. ***
 
+28/12/26
+- Fixed ringtone / multi-sink audio routing when Bluetooth headphones are connected
+- Fixed Dolby Codec2 service crashes on boot
+- Fixed tap-to-show ambient display waking the full screen
+- Fixed display ESD state lockout on ignored status failures
+- Fixed ParanoidGlyph crash and SELinux denials on Bluetooth toggle
+
 19/12/26
 - Initial Android 17 QPR2 build (December 2026 security patch)
 - Added PixelOS OTA Updater support
